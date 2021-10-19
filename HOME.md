@@ -6,10 +6,15 @@
 
 * Who's making this game?
 > Nasr Bin Safwan - Product Owner / Art Lead
+
 > Perri Bentley - Game Design / Writing
+
 > Owen Ravelo - Programming / Technical help
+
 > Ashley - Concept artist / Character designer
+
 > Ashlyn - Sound
+
 > Ed - Sound
 
 
