@@ -1,0 +1,16 @@
+# Ms. Scheele's Mystery Manor
+## The Entrance Way
+
+* What is this game?
+> Ms. Scheele's Mystery Manor is a 2.5d Victorian aesthetic murder mystery game in which you explore and solve the murders of multiple guests, reliving the same night until a conclusion is made.
+
+* Who's making this game?
+> Nasr Bin Safwan - Product Owner / Art Lead
+> Perri Bentley - Game Design / Writing
+> Owen Ravelo - Programming / Technical help
+> Ashley - Concept artist / Character designer
+> Ashlyn - Sound
+> Ed - Sound
+
+
+
