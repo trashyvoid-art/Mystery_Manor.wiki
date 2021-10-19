@@ -11,11 +11,11 @@
 
 > Owen Ravelo - Programming / Technical help
 
-> Ashley - Concept artist / Character designer
+> Ashley Rogers - Concept artist / Character designer
 
-> Ashlyn - Sound
+> Ashlyn Parsons - Sound Design
 
-> Ed - Sound
+> Ed - Sound Design
 
 
 
