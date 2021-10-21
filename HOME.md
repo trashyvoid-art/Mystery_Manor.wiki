@@ -12,7 +12,7 @@
 
 > Perri Bentley - Game Design / Writing
 
-> Owen Ravelo - Programming / Technical help
+> Owen Ravelo - Programming / Technical help - ([Website](https://simmgames.com))
 
 > Ashley Rogers - Concept artist / Character designer
 
