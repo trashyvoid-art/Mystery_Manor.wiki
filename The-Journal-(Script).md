@@ -46,3 +46,12 @@ This is an entry for the journal. It can be listed as non-editable to prevent ta
 | string | UpdateNote(string NewNote) | Updates the note if the note can be edited. Returns the new note string. |
 
 # Examples 
+
+## How to grab the global journal
+The global journal will be stored in the `Utility.Toolbox` singleton class.
+``` C#
+Journal j = Utility.Toolbox.Instance.Journal;
+```
+This code can be used in the Variable Section of a Dialogue Tree and then you can use `j` to add new entries in the Dialogue
+
+## Dialogue Entry Update Example
