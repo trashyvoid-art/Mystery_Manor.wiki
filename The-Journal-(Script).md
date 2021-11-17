@@ -50,7 +50,7 @@ This is an entry for the journal. It can be listed as non-editable to prevent ta
 ## How to grab the global journal
 The global journal will be stored in the `Utility.Toolbox` singleton class.
 ``` C#
-Journal j = Utility.Toolbox.Instance.Journal;
+Notes.Journal j = Utility.Toolbox.Instance.Journal;
 ```
 This code can be used in the Variable Section of a Dialogue Tree and then you can use `j` to add new entries in the Dialogue
 
